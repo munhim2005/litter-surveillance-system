@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+frontend/node_modules/
+frontend/dist/
+FineDatabase/
+face_database/representations_*.pkl
+face_database/ds_model_*.pkl
+*.pt
+*.tflite
+.DS_Store
+.vscode/
