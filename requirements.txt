@@ -3,9 +3,7 @@ uvicorn[standard]>=0.34,<1.0
 pandas>=2.2,<3.0
 openpyxl>=3.1,<4.0
 python-multipart>=0.0.9,<1.0
-
-# Vision / robot pipeline (surveillance_core.py)
+torch>=2.2,<3.0
 ultralytics>=8.3,<9.0
 opencv-python>=4.9,<5.0
 deepface>=0.0.90,<0.1.0
-requests>=2.31,<3.0
