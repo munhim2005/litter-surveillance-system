@@ -48,6 +48,7 @@ models_list = ["VGG-Face", "Facenet", "Facenet512", "OpenFace", "DeepFace", "Dee
 metrics     = ["cosine", "euclidean", "euclidean_l2"]
 
 FACE_DB_PATH = "face_database"
+os.makedirs(FACE_DB_PATH, exist_ok=True)
 CAMERA_SOURCE = os.environ.get("CAMERA_SOURCE", "1")
 try:
     CAMERA_SOURCE = int(CAMERA_SOURCE)
